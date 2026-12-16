@@ -1,5 +1,5 @@
 # ZE08-CH2O external component rewrite
-
+[Yamada-da/winsen_ze08_ch2o](https://github.com/Yamada-da/winsen_ze08_ch2o) <br/>
 Fixes sporadic `Bad response header from ZE08` / `Timeout waiting for ZE08 response` warnings and removes main-loop blocking.
 
 - **Non-blocking**: `update()` now only sends the query; frames are parsed by a state machine in `loop()`. The old busy-wait could block the main loop for up to 1s.
@@ -12,6 +12,7 @@ Python files and YAML usage are unchanged — just replace the `components/ze08_
 
 ---------------------------
 ## Original README
+forked from [haplm/winsen_ze08_ch2o](https://github.com/haplm/winsen_ze08_ch2o)
 # Support for Winsen ZE08-CH2O in ESPHome
 
 This is a simple external component (as required by ESPHome 2025.2 and later) enabling use of Winsen ZE08-CH2O in ESPHome / Home Assistant.
