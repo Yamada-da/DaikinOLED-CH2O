@@ -92,7 +92,6 @@ void ZE08CH2OSensor::loop() {
 void ZE08CH2OSensor::dump_config() {
   ESP_LOGCONFIG(TAG, "ZE08-CH2O:");
   LOG_SENSOR("  ", "Formaldehyde", this->ch2o_ppb_);
-  this->check_uart_settings(9600);
 }
 
 }  // namespace ze08_ch2o
