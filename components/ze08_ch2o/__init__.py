@@ -16,6 +16,10 @@ CONFIG_SCHEMA = cv.Schema({
     cv.Required(CONF_UART_ID): cv.use_id(uart.UARTComponent),
 }).extend(cv.polling_component_schema('5s'))
 
+FINAL_VALIDATE_SCHEMA = uart.final_validate_device_schema(
+    "ze08_ch2o", baud_rate=9600, require_tx=True, require_rx=True
+)
+
 async def to_code(config):
     var = cg.new_Pvariable(config[CONF_ID])
     await cg.register_component(var, config)
